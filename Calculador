@@ -1,0 +1,5 @@
+pl-calculadora/
+│
+├── main.py                  # Código principal de la calculadora
+├── requirements.txt         # Librerías necesarias
+└── README.md                # Instrucciones y descripción del proyecto
